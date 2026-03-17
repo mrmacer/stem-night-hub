@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Skook29 Innovation Portal</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#0a1628;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+h1{
+color:#00e676;
+}
+
+.card{
+background:#112240;
+padding:20px;
+margin:20px auto;
+border-radius:12px;
+width:600px;
+}
+
+button{
+padding:12px 20px;
+margin:10px;
+border:none;
+border-radius:8px;
+background:#00e676;
+color:black;
+font-weight:bold;
+cursor:pointer;
+}
+
+#output{
+margin-top:20px;
+font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🚀 Skook29 Innovation Portal</h1>
+<p>Explore • Build • Compete • Discover</p>
+
+<div class="card">
+
+<h2>AI STEM Lesson Generator</h2>
+
+<button onclick="generateLesson()">Generate Lesson Idea</button>
+
+<div id="lesson"></div>
+
+</div>
+
+<div class="card">
+
+<h2>Engineering Challenge Generator</h2>
+
+<button onclick="generateChallenge()">Generate Challenge</button>
+
+<div id="challenge"></div>
+
+</div>
+
+<div class="card">
+
+<h2>Innovation Leaderboard</h2>
+
+<p>1️⃣ Pine Grove – 92 pts</p>
+<p>2️⃣ Tamaqua – 88 pts</p>
+<p>3️⃣ Blue Mountain – 85 pts</p>
+<p>4️⃣ Pottsville – 81 pts</p>
+
+</div>
+
+<script>
+
+function generateLesson(){
+
+let lessons=[
+"Design a wind turbine using cardboard that can power an LED.",
+"Build a bridge from K'Nex that can hold 1kg.",
+"Create a water filtration system using household materials.",
+"Program a robot to navigate a maze using sensors."
+]
+
+let pick=lessons[Math.floor(Math.random()*lessons.length)]
+
+document.getElementById("lesson").innerHTML=pick
+
+}
+
+function generateChallenge(){
+
+let challenges=[
+"Design a disaster relief drone delivery system.",
+"Build a structure that survives an earthquake simulation.",
+"Create a machine that sorts recyclable materials.",
+"Design a device that helps elderly people water plants."
+]
+
+let pick=challenges[Math.floor(Math.random()*challenges.length)]
+
+document.getElementById("challenge").innerHTML=pick
+
+}
+
+</script>
+
+</body>
+</html>
